@@ -226,11 +226,7 @@ Run:
 
 ---
 
-## Quick Start (Summary)
 
-1. Copy folder to: `C:\xampp\htdocs\event-ticketing-system\event-ticketing-system\`
-2. Start Apache + MySQL in XAMPP
-3. Import DB scripts in phpMyAdmin:
    - `sql/database.sql`
    - `sql/schema.sql`
 4. Open: `http://localhost/event-ticketing-system/`
